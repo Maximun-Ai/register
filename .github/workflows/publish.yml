@@ -1,18 +1,7 @@
 name: Publish
 
 on:
-    push:
-        branches: [master]
-        paths:
-            - "domains/*"
-            - ".github/workflows/publish.yml"
-            - "util/reserved.json"
-            - "dnsconfig.js"
-
     workflow_dispatch:
-
-concurrency:
-    group: ${{ github.ref }}-publish
 
 jobs:
     dns:

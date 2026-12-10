@@ -1,19 +1,7 @@
 name: Raw API
 
 on:
-    push:
-        branches: [master]
-        paths:
-            - "domains/*"
-            - ".github/workflows/raw-api.yml"
-            - "util/raw-api.js"
-            - "util/reserved.json"
-
     workflow_dispatch:
-
-concurrency:
-    group: ${{ github.ref }}-raw-api
-    cancel-in-progress: true
 
 jobs:
     update:
