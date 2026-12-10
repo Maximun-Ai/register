@@ -2,7 +2,7 @@ name: DNSControl
 
 on:
     push:
-        branches: [main]
+        branches: [master]
         paths:
             - ".github/workflows/dnscontrol.yml"
             - "dnsconfig.js"
